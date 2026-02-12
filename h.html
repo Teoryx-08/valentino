@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>San Valentino 💘</title>
+  <link rel="stylesheet" href="c.css" />
+</head>
+<body>
+  <div class="bg" aria-hidden="true">
+    <span class="blob b1"></span>
+    <span class="blob b2"></span>
+    <span class="blob b3"></span>
+  </div>
+
+  <main class="wrap">
+    <header class="topbar">
+      <div class="pill">💌 Messaggio segreto</div>
+      <div class="progress" aria-hidden="true">
+        <span class="dot active" data-step="1"></span>
+        <span class="dot" data-step="2"></span>
+        <span class="dot" data-step="3"></span>
+      </div>
+    </header>
+
+    <section class="card">
+      <!-- SCREEN 1 -->
+      <section class="screen active" id="screen-ask">
+        <h1 class="title center">Vuoi stare con me a San Valentino? 💘</h1>
+        <p class="subtitle center">
+          Ho fatto questa paginetta solo per te. Rispondi col cuore 😌✨
+        </p>
+
+        <div class="cta">
+          <button class="btn btn-yes" id="yesBtn" type="button">
+            <span class="glow" aria-hidden="true"></span>
+            <span class="label">Sì 💖</span>
+          </button>
+
+          <button class="btn btn-no" id="noBtn" type="button">
+            No 🙃
+          </button>
+        </div>
+
+        <p class="micro center" id="microText" aria-live="polite"></p>
+      </section>
+
+      <!-- SCREEN 2 (CENA) -->
+      <section class="screen" id="screen-menu">
+        <h2 class="title center">CENA 🍽️</h2>
+
+        <p class="subtitle center">
+          <strong>Il menu è questo… anche se mi mangerei solo te 😳💘</strong>
+        </p>
+
+        <div class="menuWrap">
+          <div class="menuHeader">
+            <div class="menuTitle">MENÙ 🍽️✨</div>
+            <div class="menuTag">serata ufficialissima 💘</div>
+          </div>
+
+          <div class="menuGrid">
+            <div class="menuCardItem">
+              <div class="menuIcon">🥇</div>
+              <div class="menuLabel"><strong>Primo</strong></div>
+              <div class="menuValue">Crispy beef tacos 🌮 + patatine fritte 🍟</div>
+            </div>
+
+            <div class="menuCardItem">
+              <div class="menuIcon">🥈</div>
+              <div class="menuLabel"><strong>Secondo</strong></div>
+              <div class="menuValue">“Boohhh poi vediamo” 😌</div>
+            </div>
+
+            <div class="menuCardItem dessertCard">
+              <div class="menuIcon">🍰</div>
+              <div class="menuLabel"><strong>Dolce</strong></div>
+              <div class="menuValue">
+                Io l’ho già scelto… per te è:
+                <div class="field inlineField">
+                  <label for="dessert">Scegli 💖</label>
+                  <select id="dessert">
+                    <option value="Cookie pie 🍪">Cookie pie 🍪</option>
+                    <option value="Torta al cioccolato 🍫">Torta al cioccolato 🍫</option>
+                    <option value="Muffin 🧁">Muffin 🧁</option>
+                    <option value="Altro (scrivo sotto)">Altro (scrivo sotto)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="sushiHype">
+            🍣 <span class="sushiFont">POI DOMENICA ANDIAMO ANCHE AL SUSHIIIII</span> 🥳🥳
+          </div>
+
+          <div class="field">
+            <label for="otherFood">Se vuoi altro scrivilo quaaa ✍️</label>
+            <textarea id="otherFood" placeholder="Es: niente cose piccanti, voglio anche..."></textarea>
+          </div>
+        </div>
+
+        <div class="nav">
+          <button class="btn btn-secondary" id="backToAsk" type="button">⬅ Indietro</button>
+          <button class="btn btn-primary" id="toActivities" type="button">Avanti ➜</button>
+        </div>
+      </section>
+
+      <!-- SCREEN 3 (ATTIVITÀ) -->
+      <section class="screen" id="screen-activities">
+        <h2 class="title center">ATTIVITÀ ✨</h2>
+        <p class="subtitle center">Scegli vibe + cosa facciamo a casa 😌🏡</p>
+
+        <div class="grid">
+          <div class="field">
+            <label for="vibe">In che vibe vuoi? 💫</label>
+            <select id="vibe">
+              <option value="Romantico 💘" selected>Romantico 💘</option>
+              <option value="Divertente 😄">Divertente 😄</option>
+              <option value="Chill 😌">Chill 😌</option>
+              <option value="Avventura ✨">Avventura ✨</option>
+              <option value="Noioso 😴" id="boringOption">Noioso 😴</option>
+            </select>
+
+            <div class="boringStrike" id="boringStrike" hidden>
+              <span class="strike">Noioso 😴</span> — <strong>vietato</strong> 😤💘
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="homeActivity">Attività principale (a casa) 🏠</label>
+            <select id="homeActivity">
+              <option value="Film + coccole 🍿">Film + coccole 🍿</option>
+              <option value="Cuciniamo insieme 👩‍🍳👨‍🍳">Cuciniamo insieme 👩‍🍳👨‍🍳</option>
+              <option value="Giochi (carte/boardgame/videogame) 🎮">Giochi (carte/boardgame/videogame) 🎮</option>
+              <option value="Playlist + ballo in salotto 💃🕺">Playlist + ballo in salotto 💃🕺</option>
+              <option value="Spa a casa (relax) 🧖‍♀️🧖‍♂️">Spa a casa (relax) 🧖‍♀️🧖‍♂️</option>
+              <option value="Massaggini + atmosfera ✨">Massaggini + atmosfera ✨</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="note">Nota veloce (opzionale) ✍️</label>
+            <textarea id="note" placeholder="Es: niente stress, voglio solo te, musica, ecc."></textarea>
+          </div>
+        </div>
+
+        <div class="nav">
+          <button class="btn btn-secondary" id="backToMenu" type="button">⬅ Indietro</button>
+          <button class="btn btn-primary" id="sendChoices" type="button">Invia le scelte 💌</button>
+        </div>
+
+        <p class="tiny center">(Si apre Gmail nella stessa scheda con la mail già pronta.)</p>
+      </section>
+    </section>
+  </main>
+
+  <!-- Overlay YES celebration -->
+  <div class="overlay" id="yesOverlay" aria-hidden="true">
+    <div class="overlayCard" role="dialog" aria-modal="true">
+      <div class="sparkle" aria-hidden="true">✨</div>
+      <h2 class="bigText">SIIII! 💖</h2>
+      <p class="midText">GRAZIE TI AMO TANTISSIMO 😭💘</p>
+      <button class="btn btn-primary" id="overlayContinue" type="button">Continua ➜</button>
+    </div>
+  </div>
+
+  <!-- Overlay “Noioso” -->
+  <div class="overlay" id="boringOverlay" aria-hidden="true">
+    <div class="overlayCard bigWarn" role="dialog" aria-modal="true">
+      <h2 class="bigText">IMPOSSIBILE AMORE MIO</h2>
+      <p class="midText">NOI NON CI ANNOIAMO MAI! 💥💘</p>
+    </div>
+  </div>
+
+  <!-- Final full-screen -->
+  <div class="finalScreen" id="finalScreen" aria-hidden="true">
+    <div class="finalCenter">
+      <div class="finalTitle">AMORE MIO<br/>SEI LA MIA VITA</div>
+      <div class="finalHearts">💘💘💘</div>
+    </div>
+  </div>
+
+  <!-- Invisible growing hitbox for YES -->
+  <div id="yesShield" class="yesShield" aria-hidden="true"></div>
+
+  <script src="j.js"></script>
+</body>
+</html>
